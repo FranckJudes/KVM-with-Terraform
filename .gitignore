@@ -1,0 +1,14 @@
+.terraform.lock.hcl
+terraform.tfstate
+terraform.tfstate.backup
+jammy-server-cloudimg-amd64.img
+.terraform/*
+**/*.qcow2
+**/*.iso
+**/*.img
+**/*.raw
+**/*.vdi
+**/*.vmdk
+**/*.vhd
+**/*.vhdx
+**/*.vhdx
